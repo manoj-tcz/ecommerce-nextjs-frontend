@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="450" viewBox="0 0 900 450">
+  <defs>
+    <linearGradient id="card" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="450" fill="url(#card)"/>
+  <rect x="50" y="60" width="800" height="330" rx="24" fill="#334155" opacity="0.65"/>
+  <text x="110" y="230" fill="#f8fafc" font-size="52" font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    Ecommerce Section
+  </text>
+</svg>
